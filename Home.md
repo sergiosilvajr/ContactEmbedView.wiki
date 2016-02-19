@@ -14,6 +14,8 @@ Basically we have two approaches:
 The gif below shows the current state of our component.
 
 ![](https://github.com/sergiosilvajr/ContactEmbedView/blob/master/CustomView/app/repoimgfiles/component.gif)
+
+
 2 - When you need select more than one contact.
 
 Under development.. please, be patient.
