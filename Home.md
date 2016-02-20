@@ -1,4 +1,4 @@
-Welcome to the ContactEmbedView wiki!
+# Welcome to the ContactEmbedView wiki!
 
 It is like a customization of MultAutoCompleteTextView, but only for contacts.
 
@@ -9,21 +9,21 @@ This UI component will work to select contacts from our the Android user agenda 
 
 Basically we have two approaches:
 
-1 - When you need only select one contact.
+## 1 - When you need only select one contact.
 
 The gif below shows the current state of our component.
 
 ![](https://github.com/sergiosilvajr/ContactEmbedView/blob/master/CustomView/app/repoimgfiles/component.gif)
 
 
-2 - When you need select more than one contact.
+## 2 - When you need select more than one contact.
 
 Under development.. please, be patient.
 
 ps: This component is available only on Android Systems. iOS version is also under development.
 
 
-How to use: 
+## How to use: 
 
 First add read contact permission on your manifest file:  
 
