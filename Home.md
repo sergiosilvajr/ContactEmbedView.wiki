@@ -11,15 +11,16 @@ Basically we have two approaches:
 
 ## 1 - When you need only select one contact.
 
-The gif below shows the current state of our component.
+The gif below shows the current state of the component.
+
+Android Version:
 
 ![](https://github.com/sergiosilvajr/ContactEmbedView/blob/master/CustomView/app/repoimgfiles/component.gif)
 
+iOS Version: 
 
 ## 2 - When you need select more than one contact.
 
 Under development.. please, be patient.
 
-ps: This component is available only on Android Systems. iOS version is also under development.
-
-![](http://gfycat.com/ElementaryPowerlessChrysomelid)
+ps: This component is available on both Android and iOS systems.
