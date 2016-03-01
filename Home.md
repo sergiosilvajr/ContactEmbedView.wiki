@@ -21,3 +21,5 @@ The gif below shows the current state of our component.
 Under development.. please, be patient.
 
 ps: This component is available only on Android Systems. iOS version is also under development.
+
+![](http://gfycat.com/ElementaryPowerlessChrysomelid)
