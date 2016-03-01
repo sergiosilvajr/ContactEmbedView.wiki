@@ -19,6 +19,8 @@ Android Version:
 
 iOS Version: 
 
+![](https://github.com/sergiosilvajr/ContactEmbedView/blob/master/customswift/customswift/Screen_Recording.gif)
+
 ## 2 - When you need select more than one contact.
 
 Under development.. please, be patient.
